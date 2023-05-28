@@ -3,7 +3,7 @@
 Objective: To ensure that users can successfully register and authenticate their accounts in the walking-bus app.
 Test Scenario: Test the user registration and login processes.
 
-Test Steps:
+_Test Steps:_
 
 1.	Verify that users can create new accounts by providing the required information.
 2.	Validate that users receive confirmation emails or verification codes for account activation.
@@ -18,7 +18,7 @@ Test Steps:
 Objective: To test the child tracking and parental control features in the walking-bus app.
 Test Scenario: Test the functionality related to tracking children's locations and parental control options.
 
-Test Steps:
+_Test Steps:_
 
 1.	Verify that parents can link their child's account to their own account for tracking purposes.
 2.	Test the real-time location tracking feature to ensure accurate and secure location updates.
@@ -43,11 +43,12 @@ _Test Steps:_
 6.	Test the reporting and blocking functionality to ensure users can report inappropriate behavior or content.
 7.	Verify that game scores, achievements, and rewards are accurately tracked and displayed.
 
-**### Test Plan 4: Route Planning and Navigation**
+**Test Plan 4: Route Planning and Navigation**
+
 Objective: To test the functionality of route planning and navigation in the walking-bus app.
 Test Scenario: Test the features related to finding routes and navigation guidance.
 
-Test Steps:
+_Test Steps:_
 
 1.	Verify that users can enter their starting point and destination to plan a walking route.
 2.	Validate that the app provides accurate and efficient route suggestions based on the entered locations.
@@ -57,11 +58,12 @@ Test Steps:
 6.	Validate that users can access additional information about landmarks or points of interest along the route.
 7.	Verify that the app provides estimated walking times and distances for planned routes.
 
-**### Test Plan 5: Application Performance and Responsiveness**
+**Test Plan 5: Application Performance and Responsiveness**
+
 Objective: To assess the performance and responsiveness of the walking-bus app.
 Test Scenario: Test the app's speed, stability, and responsiveness under various conditions.
 
-Test Steps:
+_Test Steps:_
 
 1.	Test the app's load time and responsiveness during startup and login processes.
 2.	Validate that the app functions smoothly without excessive lag or delays.
@@ -71,11 +73,12 @@ Test Steps:
 6.	Validate that the app maintains stability and does not crash or freeze during regular usage.
 7.	Assess the app's resource utilization, such as CPU and memory usage, and ensure optimal performance.
 
-**### Test Plan 6: Compatibility Testing**
+**Test Plan 6: Compatibility Testing**
+
 Objective: To test the compatibility of the walking-bus app across various devices and platforms.
 Test Scenario: Test the app's compatibility with different operating systems, devices, and screen sizes.
 
-Test Steps:
+_Test Steps:_
 
 1.	Test the app on different mobile devices, including smartphones and tablets.
 2.	Validate compatibility across various operating systems, such as iOS and Android.
@@ -85,11 +88,12 @@ Test Steps:
 6.	Validate that all app features and functionalities work as expected across different platforms.
 7.	Address any compatibility issues identified during testing by adjusting the app's design or code.
 
-**### Test Plan 7: Data Security and Privacy**
+**Test Plan 7: Data Security and Privacy**
+
 Objective: To test the security and privacy measures implemented in the walking-bus app.
 Test Scenario: Test the data protection and privacy features to ensure the safety of user information.
 
-Test Steps:
+_Test Steps:_
 
 1.	Validate that the app securely stores and encrypts user data, including personal information.
 2.	Test the security of user authentication and authorization mechanisms.
@@ -99,11 +103,12 @@ Test Steps:
 6.	Test the app's response to potential data breaches or unauthorized access attempts.
 7.	Verify that users have control over their personal data and can delete or modify it as required.
 
-**### Test Plan 8: Usability and User Experience**
+**Test Plan 8: Usability and User Experience**
+
 Objective: To evaluate the walking-bus app's usability and overall user experience.
 Test Scenario: Test the app's user interface, navigation, and intuitiveness.
 
-Test Steps:
+_Test Steps:_
 
 1.	Define the target user personas for the walking-bus app, considering different age groups.
 2.	Create usability test cases covering common user journeys and scenarios.
@@ -113,11 +118,12 @@ Test Steps:
 6.	Iterate on the design and functionality based on user feedback.
 7.	Repeat the usability testing cycle to validate the effectiveness of the changes made.
 
-**### Test Plan 9: Performance and Scalability**
+**Test Plan 9: Performance and Scalability**
+
 Objective: To assess the walking-bus app's performance and scalability under expected user loads.
 Test Scenario: Test the app's performance under various load conditions.
 
-Test Steps:
+_Test Steps:_
 
 1.	Define the expected user load and traffic patterns for the walking-bus app.
 2.	Utilize load testing tools to simulate concurrent user activities.
@@ -128,11 +134,12 @@ Test Steps:
 7.	Repeat the load testing process with increased user loads to ensure scalability.
 
 
-**### Test Plan 10: Integration Testing**
+**Test Plan 10: Integration Testing**
+
 Objective: To test the integration between the different components and APIs used in the walking-bus app.
 Test Scenario: Test the interaction and interoperability of the app's components.
 
-Test Steps:
+_Test Steps:_
 
 1.	Identify the key components and APIs used in the walking-bus app.
 2.	Test the integration between the app's frontend and backend systems.
