@@ -1,4 +1,5 @@
 **Test Plan 1: User Registration and Authentication**
+
 Objective: To ensure that users can successfully register and authenticate their accounts in the walking-bus app.
 Test Scenario: Test the user registration and login processes.
 
@@ -12,7 +13,8 @@ Test Steps:
 6.	Test the "Forgot Password" feature to ensure users can reset their passwords securely.
 7.	Validate the security measures implemented for user authentication, such as password hashing and encryption.
 
-**### Test Plan 2: Child Tracking and Parental Control**
+**Test Plan 2: Child Tracking and Parental Control**
+
 Objective: To test the child tracking and parental control features in the walking-bus app.
 Test Scenario: Test the functionality related to tracking children's locations and parental control options.
 
