@@ -28,11 +28,12 @@ Test Steps:
 6.	Validate the functionality to temporarily disable or enable child tracking as per parental preferences.
 7.	Test the access control options to ensure that parents have the authority to manage their child's account settings.
 
-**### Test Plan 3: Social Interaction and Game Features**
+**Test Plan 3: Social Interaction and Game Features**
+
 Objective: To test the social interaction and game features of the walking-bus app.
 Test Scenario: Test the functionality related to socializing, games, and conversation topics.
 
-Test Steps:
+_Test Steps:_
 
 1.	Validate that users can find and connect with other children on the map.
 2.	Test the messaging or chat feature to ensure seamless communication between users.
