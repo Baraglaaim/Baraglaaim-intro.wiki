@@ -1,4 +1,4 @@
-**### Test Plan 1: User Registration and Authentication**
+**Test Plan 1: User Registration and Authentication**
 Objective: To ensure that users can successfully register and authenticate their accounts in the walking-bus app.
 Test Scenario: Test the user registration and login processes.
 
