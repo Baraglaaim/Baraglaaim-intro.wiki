@@ -39,6 +39,7 @@ Test Steps:
 5.	Validate that users can customize their profiles and avatars for personalization.
 6.	Test the reporting and blocking functionality to ensure users can report inappropriate behavior or content.
 7.	Verify that game scores, achievements, and rewards are accurately tracked and displayed.
+
 Test Plan 4: Route Planning and Navigation
 Objective: To test the functionality of route planning and navigation in the walking-bus app.
 Test Scenario: Test the features related to finding routes and navigation guidance.
