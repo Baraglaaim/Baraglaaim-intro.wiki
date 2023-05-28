@@ -81,7 +81,8 @@ Test Steps:
 5.	Test the app's compatibility with popular web browsers if a web version is available.
 6.	Validate that all app features and functionalities work as expected across different platforms.
 7.	Address any compatibility issues identified during testing by adjusting the app's design or code.
-Test Plan 7: Data Security and Privacy
+
+### # **Test Plan 7: Data Security and Privacy**
 Objective: To test the security and privacy measures implemented in the walking-bus app.
 Test Scenario: Test the data protection and privacy features to ensure the safety of user information.
 
